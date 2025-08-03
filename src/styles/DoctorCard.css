@@ -1,0 +1,130 @@
+.doctor-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: all 0.3s ease;
+  height: fit-content;
+}
+
+.doctor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.doctor-image-container {
+  position: relative;
+  height: 250px;
+  overflow: hidden;
+}
+
+.doctor-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.doctor-card:hover .doctor-image {
+  transform: scale(1.05);
+}
+
+.status-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  backdrop-filter: blur(10px);
+}
+
+.status-available {
+  background: rgba(46, 204, 113, 0.9);
+  color: white;
+}
+
+.status-booked {
+  background: rgba(231, 76, 60, 0.9);
+  color: white;
+}
+
+.status-leave {
+  background: rgba(149, 165, 166, 0.9);
+  color: white;
+}
+
+.doctor-info {
+  padding: 1.5rem;
+}
+
+.doctor-name {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.doctor-specialization {
+  color: #7f8c8d;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.doctor-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-bottom: 1.5rem;
+  color: #f39c12;
+  font-size: 0.9rem;
+}
+
+.star-icon {
+  color: #f39c12;
+}
+
+.experience {
+  color: #7f8c8d;
+}
+
+.view-profile-btn {
+  display: inline-block;
+  width: 100%;
+  text-align: center;
+  padding: 0.8rem 1.5rem;
+  background: linear-gradient(135deg, #3498db, #2980b9);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.view-profile-btn:hover {
+  background: linear-gradient(135deg, #2980b9, #3498db);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
+}
+
+@media (max-width: 768px) {
+  .doctor-card {
+    border-radius: 12px;
+  }
+  
+  .doctor-image-container {
+    height: 200px;
+  }
+  
+  .doctor-info {
+    padding: 1rem;
+  }
+  
+  .doctor-name {
+    font-size: 1.2rem;
+  }
+}
